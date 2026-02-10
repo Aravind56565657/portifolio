@@ -1,0 +1,30 @@
+/* Footer.module.css */
+.footerContainer {
+    background: #020617;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.scrollTopBtn {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: rgba(124, 58, 237, 0.1);
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin: 0 auto 2rem;
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.scrollTopBtn:hover {
+    background: #7c3aed;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+}

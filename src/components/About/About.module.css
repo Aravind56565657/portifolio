@@ -1,0 +1,139 @@
+/* About.module.css */
+.aboutSection {
+    position: relative;
+    padding: 8rem 2rem;
+    background: #020617;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+}
+
+@media (max-width: 968px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+}
+
+.heading {
+    font-family: 'Syne', sans-serif;
+    font-size: 4rem;
+    line-height: 1;
+    color: #f8fafc;
+    margin-bottom: 3rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.highlight {
+    color: #7c3aed;
+}
+
+.bulletList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.bulletItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-family: 'Inter', sans-serif;
+    color: #94a3b8;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 968px) {
+    .bulletItem {
+        justify-content: center;
+    }
+}
+
+.iconBox {
+    min-width: 40px;
+    height: 40px;
+    background: rgba(124, 58, 237, 0.1);
+    border: 1px solid rgba(124, 58, 237, 0.2);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7c3aed;
+}
+
+.visualContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.imageWrapper {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profileImage {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(124, 58, 237, 0.3);
+    box-shadow: 0 0 40px rgba(124, 58, 237, 0.15);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.imageWrapper:hover .profileImage {
+    border-color: #7c3aed;
+    box-shadow: 0 0 60px rgba(124, 58, 237, 0.4);
+    transform: translateY(-5px); /* Subtle float instead of rotate/scale */
+}
+
+.statGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.statItem {
+    background: rgba(30, 41, 59, 0.3); /* Darker, more professional */
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.statItem:hover {
+    background: rgba(30, 41, 59, 0.6);
+    border-color: rgba(124, 58, 237, 0.3);
+    transform: translateY(-2px);
+}
+
+.statValue {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.statLabel {
+    color: #94a3b8;
+    font-family: 'Space Grotesk', monospace;
+    font-size: 0.9rem;
+}
